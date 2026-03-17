@@ -10,9 +10,10 @@ Crea el código completo para una aplicación de Flutter de mi tienda de videoju
 <img width="1338" height="725" alt="image" src="https://github.com/user-attachments/assets/f5188312-7b54-4bef-8600-9d35cd2faabd" />
 <img width="1277" height="700" alt="image" src="https://github.com/user-attachments/assets/70fde9ce-46e6-4cd6-9ea0-dd750e781224" />
 <img width="1276" height="684" alt="image" src="https://github.com/user-attachments/assets/a4ddbe41-8a3a-43f5-9861-9d3cc724ccfd" />
-<img width="407" height="724" alt="image" src="https://github.com/user-attachments/assets/81e06f2e-e498-49a4-a12e-e686495ade05" />
-<img width="412" height="733" alt="image" src="https://github.com/user-attachments/assets/45512ddb-8551-4088-b4c8-4d3ff0922939" />
-<img width="411" height="735" alt="image" src="https://github.com/user-attachments/assets/6214017e-8528-456f-8983-2436c48526b7" />
-<img width="411" height="732" alt="image" src="https://github.com/user-attachments/assets/b58e2bf2-874f-464f-aceb-a6b4809065ab" />
-<img width="407" height="727" alt="image" src="https://github.com/user-attachments/assets/2dc4020e-caf6-4b42-8568-8f57b9c51812" />
+<img width="390" height="676" alt="image" src="https://github.com/user-attachments/assets/598c7da2-8bf8-4093-8ee0-96c7844f005a" />
+<img width="386" height="664" alt="image" src="https://github.com/user-attachments/assets/bbfb2988-182c-4db0-be53-77cfdc636ceb" />
+<img width="390" height="667" alt="image" src="https://github.com/user-attachments/assets/7014586c-56d5-41a5-a8c7-d3ed64a5e84c" />
+<img width="395" height="663" alt="image" src="https://github.com/user-attachments/assets/9a224bd4-a73e-4df5-807d-4855454bc57c" />
+<img width="393" height="657" alt="image" src="https://github.com/user-attachments/assets/715d2a89-f6f9-4498-b6ef-0715c4627805" />
+
 
